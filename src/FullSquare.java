@@ -6,7 +6,7 @@
  */
 public class FullSquare{
     /** Порядковий номер числа. */
-    private final int sequence_number;
+    private final int sequenceNumber;
 
     /** Значення числа. */
     private final long value;
@@ -14,21 +14,21 @@ public class FullSquare{
     /**
      * Конструктор (створює об'єкт).
      *
-     * @param sequence_number Порядковий номер числа.
+     * @param sequenceNumber Порядковий номер числа.
      * @param value Значення числа.
      */
-    public FullSquare(int sequence_number, long value){
-        this.sequence_number = sequence_number;
+    public FullSquare(int sequenceNumber, long value){
+        this.sequenceNumber = sequenceNumber;
         this.value = value;
     }
 
     /**
      * Гетер для порядкового номеру.
      *
-     * @return sequence_number;
+     * @return sequenceNumber;
      */
-    public int getSequence_number() {
-        return sequence_number;
+    public int getSequenceNumber() {
+        return sequenceNumber;
     }
     /**
      * Гетер для значення.
